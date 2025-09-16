@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: sans-serif;
+  background-color: hsl(233, 47%, 7%);
+  color: white;
+}
+.container {
+  display: flex;
+  max-width: 1000px;
+  border-radius: 10px;
+  background-color: hsl(244, 37%, 16%);
+  color: white;
+  overflow: hidden;
+}
+
+.text {
+  flex: 1;
+  padding: 2rem;
+}
+
+.photo {
+  flex: 1;
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.section-1 {
+  flex: 1;
+  padding: 20px;
+}
+.section-1 h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.section-2 p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: hsl(277, 64%, 61%);
+  margin-bottom: 2rem;
+}
+.section-2 {
+  color: hsl(277, 64%, 61%);
+}
+strong {
+  color: hsl(277, 64%, 61%);
+}
+.section-3 {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin-top: 2rem;
+  padding: 5px;
+}
+.section-3 li {
+  text-align: center;
+  color: white;
+  padding: 5px;
+}
+.section-3 h4 {
+  font-size: 1.5rem;
+}
+.section-3 p {
+  font-size: 0.8rem;
+  color: hsl(277, 64%, 61%);
+  letter-spacing: 1px;
+  padding: 10px;
+}
+.photo {
+  flex: 1;
+  position: relative;
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.photo::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsla(277, 64%, 61%, 0.6);
+}
+.attribution {
+  margin-top: 20px;
+  font-size: 11px;
+  text-align: center;
+  color: hsl(0, 0%, 70%);
+}
